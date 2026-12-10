@@ -7,7 +7,7 @@
 "A tabuada é a base de frações, porcentagem e álgebra. Mas treinar com lista de exercício é chato, e o aluno desiste antes de ganhar velocidade. O nosso projeto se liga à ODS 4, Educação de Qualidade."
 
 ## 0:50 – 1:30 · Solução
-"Esse é o Quiz Sprint: um jogo de tabuada para dois jogadores. Você chega perto, o sensor de presença acorda o jogo. Aperta OK e tem 60 segundos para acertar o máximo de contas. Escolhe a resposta com um botão, confirma com o outro. Ficou na dúvida? Cobre o sensor de luz e pula a pergunta, mas só duas vezes."
+"Esse é o Quiz Sprint: um jogo de multiplicação para dois jogadores. Você chega perto, o sensor de presença acorda o jogo. Aperta OK e tem 60 segundos para acertar o máximo de contas. Escolhe a resposta com um botão, confirma com o outro. Ficou na dúvida? Cobre o sensor de luz e pula a pergunta, mas só duas vezes."
 
 ## 1:30 – 2:10 · Gamificação e celular
 "Quanto mais rápido você responde, mais pontos ganha: esse LED vai apagando enquanto o bônus acaba. Tem três níveis, uma meta de 150 pontos, recorde e placar no final. E tudo vai para o celular pela Serial: as perguntas, os pontos e o placar. Dá até para jogar pelo celular. No Tinkercad, o Monitor Serial faz o papel do celular."

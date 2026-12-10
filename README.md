@@ -1,9 +1,9 @@
-# Quiz Sprint: treino de tabuada gamificado com Arduino
+# Quiz Sprint: treino de multiplicação gamificado com Arduino
 
 > TI I – Programação · Ciência da Computação · PUC Minas · 2026/2 · Trabalho Final (P4)
 > **ODS 4 – Educação de Qualidade**
 
-O Quiz Sprint é um jogo de tabuada para 2 jogadores, feito com Arduino e simulado no Tinkercad. Cada jogador tem 60 segundos para acertar o máximo de multiplicações de múltipla escolha (A, B ou C), com pontos, níveis, bônus de tempo, meta e recorde. As perguntas e o placar são enviados ao celular pela Serial, e o celular também serve de controle. No Tinkercad, o Monitor Serial simula o celular.
+O Quiz Sprint é um jogo de multiplicação para 2 jogadores, feito com Arduino e simulado no Tinkercad. Cada jogador tem 60 segundos para acertar o máximo de multiplicações de múltipla escolha (A, B ou C), com pontos, níveis, bônus de tempo, meta e recorde. As perguntas e o placar são enviados ao celular pela Serial, e o celular também serve de controle. No Tinkercad, o Monitor Serial simula o celular.
 
 ## 🎬 Vídeo: pitch e demonstração
 
@@ -25,6 +25,8 @@ https://www.youtube.com/watch?v=6t7RpxNF6E0
 ## 🧩 O problema e a ODS
 
 No PISA 2022, 73% dos estudantes brasileiros de 15 anos ficaram abaixo do nível básico em matemática; na média da OCDE, foram 31% ([Agência Gov / Inep](https://agenciagov.ebc.com.br/noticias/202312/divulgados-os-resultados-do-pisa-2022)). Sem fluência na tabuada, frações, porcentagem e álgebra ficam mais difíceis. O Quiz Sprint transforma o treino repetitivo em uma disputa curta, com retorno imediato e recompensa pela rapidez.
+
+**Público:** alunos do 3º ao 9º ano do ensino fundamental e professores de matemática ou de reforço escolar.
 
 ## 🕹️ Como jogar
 
