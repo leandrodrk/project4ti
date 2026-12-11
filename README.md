@@ -113,8 +113,7 @@ quiz-sprint/
 │   ├── algoritmo.pdf       pseudocódigo
 │   ├── relatorio.pdf       relatório completo
 │   ├── proposta_mvp.pdf    proposta de produto (1 página)
-│   ├── slides.pdf          apresentação
-│   └── roteiro_pitch.md    roteiro do pitch de 3 min
+│   └── slides.pdf          apresentação
 └── imagens/                circuito do Tinkercad
 ```
 
@@ -124,4 +123,3 @@ quiz-sprint/
 - [Relatório](docs/relatorio.pdf)
 - [Proposta de produto (MVP)](docs/proposta_mvp.pdf)
 - [Slides da apresentação](docs/slides.pdf)
-- [Roteiro do pitch](docs/roteiro_pitch.md)
