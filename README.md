@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=6t7RpxNF6E0
 ## 👥 Equipe
 
 - Leandro Wenderson
-- Marcos Felipe
+- Marcus Felipe
 - Marcu Antônio
 - Vinícius Bretas
 - Arthur Chaib
