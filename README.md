@@ -123,3 +123,4 @@ quiz-sprint/
 - [Relatório](docs/relatorio.pdf)
 - [Proposta de produto (MVP)](docs/proposta_mvp.pdf)
 - [Slides da apresentação](docs/slides.pdf)
+- [Testes automáticos](testes/README.md)
